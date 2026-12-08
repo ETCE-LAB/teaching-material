@@ -26,7 +26,7 @@ The MOOC (Massive Open Online Course) for this course is available online: [Link
 | L03 | Challenges of the 21st Century II - Climate Change         | [Slides](LTG-L03-Challenges-II.pdf)                              | [Video](https://youtu.be/ies0Vt0Nt-A) |
 | L04 | Overshoot, the Limits to Growth and Planetary Boundaries (MOOC)| [Slides](LTG-L04-Limits-to-Growth-and-Planetary-Boundaries.pdf)   | [Part-1](https://youtu.be/J_Rpr_la4Ds), [Part-2](https://youtu.be/SXUJHlUySno), [Part-3](https://youtu.be/Cyjci_eKbLA) |
 | L05 | The Circular Economy                                       | [Slides](LTG-L05-Circular-Economy.pdf)                           | [Video](https://youtu.be/tehFI9FmHL8) |
-| L06 | Sustainability and Political (In-)Action                   | [Slides](LTG-L06-Sustainability-and-Political-(In-)Action.pdf)   |                                       |
+| L06 | Sustainability and Political (In-)Action                   | [Slides](LTG-L06-Sustainability-and-Political-(In-)Action.pdf)   | [Video](https://youtu.be/BJxhXTS5Fsw) |
 | L07 | Circular Societies                                         | [Slides](LTG-L07-Circular-Societies.pdf)                         |                                       |
 | L08 | Complex Societies and Technology                           | [Slides](LTG-L08-Complex-Societies-and-Technology.pdf)           |                                       |
 | L09 | Recorded Lecture (David Inkermann) – Life Cycle Planning of Durable Products |                                                |                                       |
